@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button>Vibrate</button>
+
+</body>
+</html>
+<script>
+document.querySelector('button').addEventListener('click', () => {
+  if (navigator.vibrate) {
+    navigator.vibrate([200, 100, 200]); // Vibrate pattern: vibrate 200ms, pause 100ms, vibrate 200ms
+  } else {
+    alert('Vibration API not supported on this device.');
+  }
+});
+</script>
